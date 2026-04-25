@@ -1,0 +1,10 @@
+C:\VS code\CongNghePhanMem\Assignment 2\OrderManagementRazor\obj\Debug\net8.0\OrderManagementRazor.csproj.AssemblyReference.cache
+C:\VS code\CongNghePhanMem\Assignment 2\OrderManagementRazor\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\VS code\CongNghePhanMem\Assignment 2\OrderManagementRazor\obj\Debug\net8.0\OrderManagementRazor.GeneratedMSBuildEditorConfig.editorconfig
+C:\VS code\CongNghePhanMem\Assignment 2\OrderManagementRazor\obj\Debug\net8.0\OrderManagementRazor.AssemblyInfoInputs.cache
+C:\VS code\CongNghePhanMem\Assignment 2\OrderManagementRazor\obj\Debug\net8.0\OrderManagementRazor.AssemblyInfo.cs
+C:\VS code\CongNghePhanMem\Assignment 2\OrderManagementRazor\obj\Debug\net8.0\OrderManagementRazor.csproj.CoreCompileInputs.cache
+C:\VS code\CongNghePhanMem\Assignment 2\OrderManagementRazor\obj\Debug\net8.0\OrderManagementRazor.MvcApplicationPartsAssemblyInfo.cache
+C:\VS code\CongNghePhanMem\Assignment 2\OrderManagementRazor\obj\Debug\net8.0\OrderManagementRazor.RazorAssemblyInfo.cache
+C:\VS code\CongNghePhanMem\Assignment 2\OrderManagementRazor\obj\Debug\net8.0\OrderManagementRazor.RazorAssemblyInfo.cs
+C:\VS code\CongNghePhanMem\Assignment 2\OrderManagementRazor\obj\Debug\net8.0\OrderManagementRazor.sourcelink.json
